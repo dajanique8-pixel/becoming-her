@@ -35,7 +35,7 @@
     </main>
     <script>
       (async () => {
-        const BUILD = '1beef24d40cd'
+        const BUILD = '5aee372f726f'
         const list = document.getElementById('list')
         const row = (id, k) => { const li = document.createElement('li'); li.id = id; li.innerHTML = '<span class="k"></span><span class="v wait">checking</span><span class="d"></span>'; li.children[0].textContent = k; list.append(li); return li }
         const set = (li, tone, v, d) => { li.children[1].className = 'v ' + tone; li.children[1].textContent = v; li.children[2].textContent = d || '' }
