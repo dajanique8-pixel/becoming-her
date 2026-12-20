@@ -35,7 +35,7 @@
     </main>
     <script>
       (async () => {
-        const BUILD = 'eaf959376675'
+        const BUILD = '1beef24d40cd'
         const list = document.getElementById('list')
         const row = (id, k) => { const li = document.createElement('li'); li.id = id; li.innerHTML = '<span class="k"></span><span class="v wait">checking</span><span class="d"></span>'; li.children[0].textContent = k; list.append(li); return li }
         const set = (li, tone, v, d) => { li.children[1].className = 'v ' + tone; li.children[1].textContent = v; li.children[2].textContent = d || '' }
@@ -72,9 +72,14 @@
         } catch { set(rows.keep, 'mid', 'Unknown', '') }
 
         try {
+          // Look for the lock's own record, not merely its database: the lock screen opens that database just to
+          // look inside, which creates it empty, so the database alone says nothing.
           const names = indexedDB.databases ? (await indexedDB.databases()).map((d) => d.name) : null
-          const has = names ? names.includes('becoming-her-vault') : null
-          set(rows.setup, has ? 'yes' : 'mid', has === null ? 'Unknown' : has ? 'Yes' : 'Not yet', has ? 'A lock exists here' + (names.includes('becoming-her-sealed') ? ', and sealed entries are stored behind it.' : '.') : has === false ? 'Open the planner and choose your key file or a backup.' : 'This browser does not say.')
+          const ask = (r) => new Promise((res, rej) => { r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error) })
+          const peek = async (name, store, what) => { if (!names.includes(name)) return null; const db = await ask(indexedDB.open(name)); try { return db.objectStoreNames.contains(store) ? await ask(what(db.transaction(store).objectStore(store))) : null } finally { db.close() } }
+          const has = names ? !!(await peek('becoming-her-vault', 'v', (s) => s.get('main'))) : null
+          const kept = has ? (await peek('becoming-her-sealed', 'recs', (s) => s.count())) || 0 : 0
+          set(rows.setup, has ? 'yes' : 'mid', has === null ? 'Unknown' : has ? 'Yes' : 'Not yet', has ? 'A passcode lock exists here' + (kept ? `, with ${kept} sealed record${kept === 1 ? '' : 's'} behind it.` : '.') : has === false ? 'Open the planner and choose your key file or a backup.' : 'This browser does not say.')
         } catch { set(rows.setup, 'mid', 'Unknown', '') }
 
         let listed = null

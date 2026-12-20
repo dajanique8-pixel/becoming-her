@@ -1,6 +1,6 @@
 {
  "app": "Becoming Her 2027",
- "version": "eaf959376675",
+ "version": "1beef24d40cd",
  "files": [
   {
    "path": "app-873248dcc8.enc",
@@ -44,8 +44,8 @@
   },
   {
    "path": "check.html",
-   "bytes": 9826,
-   "sha256": "9cc43422fa47573163c5622003586c7a9ffa646abd3f62ddf231a62d14b12419"
+   "bytes": 10557,
+   "sha256": "c9ebca24f1fe2f8565c08221940d2c2d369590871854b22db497fe0b28a4f340"
   },
   {
    "path": "icons/apple-touch-icon.png",
@@ -75,7 +75,7 @@
   {
    "path": "index.html",
    "bytes": 5077,
-   "sha256": "237d421228778e0e4028dd00196049caa3e8b47ad6e1dfd6ecedfa9fd8e704ec"
+   "sha256": "bae764d2c83544b0eb01856f5f26caaacfd3b9775822630650a20b3ad69db974"
   },
   {
    "path": "manifest.webmanifest",
@@ -145,7 +145,7 @@
   {
    "path": "sw.js",
    "bytes": 2170,
-   "sha256": "d1f2b9f077f0eac4940a735783a417267653ac4b8f2be811178fda7581d77406"
+   "sha256": "a27cb291aabd64f852b5e2fc4740e3b34c19cf8ae2c3517bad0eda3e75c95973"
   }
  ]
 }
