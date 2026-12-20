@@ -1,0 +1,151 @@
+{
+ "app": "Becoming Her 2027",
+ "version": "eaf959376675",
+ "files": [
+  {
+   "path": "app-873248dcc8.enc",
+   "bytes": 367420,
+   "sha256": "873248dcc8c65f25ad91b13fd380ebd7f964c6b9b57fb81df8073aea97af339d"
+  },
+  {
+   "path": "assets/cormorant-garamond-latin-wght-italic-C-nL33vl.woff2",
+   "bytes": 39260,
+   "sha256": "6f2f5c3b1abc3d0bb035a927f66a90ca873f94fc31c4966c8d024142c2036e55"
+  },
+  {
+   "path": "assets/cormorant-garamond-latin-wght-normal-CUoBjw-S.woff2",
+   "bytes": 37640,
+   "sha256": "d80df8ff5aecd299a61549f9e29ab1ed0b9b05f4ea71d50fe978e07d5240b235"
+  },
+  {
+   "path": "assets/gate-CpX8gxAl.js",
+   "bytes": 28051,
+   "sha256": "0f562a10f89d36cf6f7f48119a88702cd1f54abb6076cf6baf831f6c7beb3d71"
+  },
+  {
+   "path": "assets/index-CDbdByGQ.css",
+   "bytes": 55133,
+   "sha256": "a73991e6c3712a68424b0c0d959207d1b781ef738bf6bbd144f0edea7b627e65"
+  },
+  {
+   "path": "assets/inter-latin-wght-normal-B-_oQOMI.woff2",
+   "bytes": 48368,
+   "sha256": "7607354f1c7c3affaa83d5efbc70b35528d5f4a9d2976f5537c21a5ffc9caa90"
+  },
+  {
+   "path": "assets/playfair-display-latin-wght-italic-DmbndNpe.woff2",
+   "bytes": 38804,
+   "sha256": "54af24bd0f911f0fd7399d5445ea2023ff501d6a69f2d728f1213072f977ab14"
+  },
+  {
+   "path": "assets/playfair-display-latin-wght-normal-BOwq7MWX.woff2",
+   "bytes": 38404,
+   "sha256": "e0c764a8e9e1cce92163c55bac4b2ad6cd4cf8c696ce2289ab5c41565e65b7e2"
+  },
+  {
+   "path": "check.html",
+   "bytes": 9826,
+   "sha256": "9cc43422fa47573163c5622003586c7a9ffa646abd3f62ddf231a62d14b12419"
+  },
+  {
+   "path": "icons/apple-touch-icon.png",
+   "bytes": 19662,
+   "sha256": "e51bb7dfc0f4ed5eb8dfa213ab1f88ae1ad3a2469b23f68efda77c6897c242ac"
+  },
+  {
+   "path": "icons/favicon.svg",
+   "bytes": 1867,
+   "sha256": "f0eb6bb11a74bd88d071b3bd2ffdc27fdb2938051bd32b11f1bf7811358aae10"
+  },
+  {
+   "path": "icons/icon-192.png",
+   "bytes": 26776,
+   "sha256": "b0f4201b1f72c2a59c1d2805751a309986f1712297561fc6439092399ff6f52c"
+  },
+  {
+   "path": "icons/icon-512.png",
+   "bytes": 110980,
+   "sha256": "5f877ee28468b4cb11a89282ef3ad9f8283c94bec3e13c27aa43d552f1000b6d"
+  },
+  {
+   "path": "icons/maskable-512.png",
+   "bytes": 69971,
+   "sha256": "3448e2cc3c8a0aaf1874efb77a857893da7b09cb0e22f033934cb6a7902a9719"
+  },
+  {
+   "path": "index.html",
+   "bytes": 5077,
+   "sha256": "237d421228778e0e4028dd00196049caa3e8b47ad6e1dfd6ecedfa9fd8e704ec"
+  },
+  {
+   "path": "manifest.webmanifest",
+   "bytes": 715,
+   "sha256": "35f46f463105e62e160c23b15abe28eccaf493663072e32307e4ad72020a5901"
+  },
+  {
+   "path": "splash/1125x2436.png",
+   "bytes": 11408,
+   "sha256": "045960fb027f3f68843f3116ccecc481e80d870985dc0cde29183567e8c475b9"
+  },
+  {
+   "path": "splash/1170x2532.png",
+   "bytes": 11710,
+   "sha256": "25a6de89a93f624e3ed0e68538771e5f6096bc027df7e83ba237acb07fd212bb"
+  },
+  {
+   "path": "splash/1179x2556.png",
+   "bytes": 11835,
+   "sha256": "7738746a6a6c5aa9772bef0e5aa86b8632fd324afd873948da7291074184460b"
+  },
+  {
+   "path": "splash/1206x2622.png",
+   "bytes": 12004,
+   "sha256": "61edfa30c6b7bc55ce429e1c4b79432ab03b1dbe868cb6f3402189f2a5661ee5"
+  },
+  {
+   "path": "splash/1242x2208.png",
+   "bytes": 11084,
+   "sha256": "d5f71a22510066ac8483cee17e6be23802fd2a4a21f4aa2b405be88e6856c67f"
+  },
+  {
+   "path": "splash/1242x2688.png",
+   "bytes": 12266,
+   "sha256": "adb303fff96bbf57df67d20d35e88d53a6f8093c5f7de23bf54137d996b3176e"
+  },
+  {
+   "path": "splash/1260x2736.png",
+   "bytes": 12428,
+   "sha256": "ef5a80a615ba4be41cadd5503fddcfe6496010263c6c80660511eec4f4c65ebe"
+  },
+  {
+   "path": "splash/1284x2778.png",
+   "bytes": 12593,
+   "sha256": "f15e630aed5473b860d50bf4eb9927b1b271a76a7640d22960469fe4f9c383ea"
+  },
+  {
+   "path": "splash/1290x2796.png",
+   "bytes": 12657,
+   "sha256": "801f10bec5e1d421c329952cb5c7262cc3e729864474f14015e8d76c2c6fdc54"
+  },
+  {
+   "path": "splash/1320x2868.png",
+   "bytes": 12954,
+   "sha256": "7687d0575f63322bc2b3b07d3880f02963212cf7086ed7778930241f1f3dcb35"
+  },
+  {
+   "path": "splash/750x1334.png",
+   "bytes": 6221,
+   "sha256": "09b72235081123bc680f0e254f539dae5d87e6ba65ad7c08b6b30569512c8e2a"
+  },
+  {
+   "path": "splash/828x1792.png",
+   "bytes": 7195,
+   "sha256": "ea179394b84f2c295ae629f74d8f731db393378eba02b8a0410aa924787c7e23"
+  },
+  {
+   "path": "sw.js",
+   "bytes": 2170,
+   "sha256": "d1f2b9f077f0eac4940a735783a417267653ac4b8f2be811178fda7581d77406"
+  }
+ ]
+}

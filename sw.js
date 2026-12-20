@@ -1,0 +1,22 @@
+/* Becoming Her 2027 offline worker. Generated at build time; do not edit. */
+const CACHE = 'becoming-her-sealed-eaf959376675'
+const ASSETS = ["./app-873248dcc8.enc","./assets/cormorant-garamond-latin-wght-italic-C-nL33vl.woff2","./assets/cormorant-garamond-latin-wght-normal-CUoBjw-S.woff2","./assets/gate-CpX8gxAl.js","./assets/index-CDbdByGQ.css","./assets/inter-latin-wght-normal-B-_oQOMI.woff2","./assets/playfair-display-latin-wght-italic-DmbndNpe.woff2","./assets/playfair-display-latin-wght-normal-BOwq7MWX.woff2","./check.html","./icons/apple-touch-icon.png","./icons/favicon.svg","./icons/icon-192.png","./icons/icon-512.png","./icons/maskable-512.png","./index.html","./manifest.webmanifest"]
+// Every file is fetched fresh from the host, never from the browser's ordinary cache, so one version is saved whole.
+self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())) })
+self.addEventListener('activate', (e) => {
+  e.waitUntil(caches.keys().then((keys) => Promise.all(keys.filter((k) => k.startsWith('becoming-her-') && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()))
+})
+self.addEventListener('fetch', (e) => {
+  const req = e.request
+  const url = new URL(req.url)
+  if (req.method !== 'GET' || url.origin !== self.location.origin) return
+  // Straight to the host, never the saved copy: the list of files, and anything the device check asks for afresh.
+  if (url.pathname.endsWith('/files.json') || url.searchParams.has('from-host')) return
+  if (req.mode === 'navigate') {
+    // The saved page opens at once, with or without a connection. A newer version is fetched behind it and offered.
+    const page = url.pathname.endsWith('/check.html') ? './check.html' : './index.html'
+    e.respondWith(caches.open(CACHE).then((c) => c.match(page)).then((hit) => hit || fetch(req)))
+    return
+  }
+  e.respondWith(caches.match(req, { ignoreSearch: true }).then((hit) => hit || fetch(req).then((r) => { if (r.ok) { const copy = r.clone(); caches.open(CACHE).then((c) => c.put(req, copy)) } return r })))
+})
